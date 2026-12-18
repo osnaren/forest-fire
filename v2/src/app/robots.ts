@@ -6,7 +6,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: '*',
       allow: '/',
-      disallow: ['/api', '/api/*'],
+      // A bare /api prefix also blocks the public /api-docs page.
+      disallow: ['/api$', '/api/'],
     },
     sitemap: `${siteConfig.url}/sitemap.xml`,
   };

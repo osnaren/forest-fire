@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 import Script from 'next/script';
 
 export const metadata: Metadata = generateSEOMetadata({
-  title: 'Home',
+  title: 'Wildfire Detection and Live Map',
   description: homeConfig.hero.description,
   pathname: '/',
   keywords: [

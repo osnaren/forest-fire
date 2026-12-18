@@ -12,6 +12,7 @@ export const metadata: Metadata = generateSEOMetadata({
 export default function MapPage() {
   return (
     <div className="flex min-h-screen flex-col">
+      <h1 className="sr-only">Live Wildfire Map with NASA FIRMS Hotspots</h1>
       <MapWrapper />
     </div>
   );

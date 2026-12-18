@@ -1,10 +1,12 @@
 import { AnimatedGroup } from '@/components/ui';
 import { siteConfig } from '@/config/pages';
+import { generateSEOMetadata } from '@/lib/seo';
 
-export const metadata = {
+export const metadata = generateSEOMetadata({
+  pathname: '/privacy',
   title: 'Privacy Policy',
   description: 'Privacy policy for Forest Fire Classifier',
-};
+});
 
 export default function PrivacyPage() {
   return (
